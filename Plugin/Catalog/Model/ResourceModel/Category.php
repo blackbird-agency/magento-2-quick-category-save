@@ -5,7 +5,7 @@
  * NOTICE OF LICENSE
  * If you did not receive a copy of the license and are unable to
  * obtain it through the world-wide-web, please send an email
- * to contact@bird.eu so we can send you a copy immediately.
+ * to support@bird.eu so we can send you a copy immediately.
  *
  * @category        Blackbird
  * @package         Blackbird_QuickCategorySave
@@ -44,7 +44,7 @@ class Category
      * @param \Magento\Catalog\Model\ResourceModel\Category $subject
      * @param \Magento\Catalog\Model\Category $category
      * @return array
-     * @throws LocalizedException
+     * @throws \Magento\Framework\Exception\LocalizedException
      */
     public function beforeSave(
         \Magento\Catalog\Model\ResourceModel\Category $subject,
