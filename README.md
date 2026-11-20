@@ -1,6 +1,9 @@
 # Quick Category Save
 
-[![License: MIT](https://img.shields.io/github/license/blackbird-agency/vat-checker-proxy-server.svg?style=flat-square)](./LICENSE)
+[![License: MIT](https://img.shields.io/github/license/blackbird-agency/magento-2-quick-category-save.svg?style=flat-square)](./LICENSE)
+
+- Store: <https://store.bird.eu/en/extension-quick-category-save-magento-2.html>
+- Support: <https://support.bird.eu/> or <support@bird.eu>
 
 Quick Category Save module create a new button in the category page which save all the configurations of a category without product update, preventing it to be offline for too much time.
 The free source is available at the [GitHub repository](https://github.com/blackbird-agency/magento-2-quick-category-save)
@@ -38,8 +41,8 @@ php bin/magento setup:upgrade
 
 For further information, contact us:
 
-- by email: hello@bird.eu
-- or by form: [https://black.bird.eu/en/contacts/](https://black.bird.eu/contacts/)
+- by email: support@bird.eu
+- or by form: [https://support.bird.eu/](https://support.bird.eu/)
 
 ## Authors
 
