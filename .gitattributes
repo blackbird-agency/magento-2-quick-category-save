@@ -6,6 +6,7 @@
 /.psalm           export-ignore
 /build            export-ignore
 /docs             export-ignore
+/CLAUDE.md        export-ignore
 /examples         export-ignore
 /phpstan          export-ignore
 /tests            export-ignore
