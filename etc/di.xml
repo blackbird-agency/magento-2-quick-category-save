@@ -16,6 +16,7 @@
  */
 -->
 <config>
+    <preference for="Blackbird\QuickCategorySave\Api\FullSaveRequirementCheckerInterface" type="Blackbird\QuickCategorySave\Model\FullSaveRequirementChecker" />
     <type name="Magento\Catalog\Controller\Adminhtml\Category\Save">
         <plugin name="Blackbird_QuickCategorySave::saveAction" type="Blackbird\QuickCategorySave\Plugin\QuickSave" sortOrder="1" />
     </type>

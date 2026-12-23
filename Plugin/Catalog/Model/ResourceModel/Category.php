@@ -19,6 +19,7 @@ declare(strict_types=1);
 
 namespace Blackbird\QuickCategorySave\Plugin\Catalog\Model\ResourceModel;
 
+use Blackbird\QuickCategorySave\Plugin\QuickSave;
 use Magento\Framework\App\RequestInterface;
 
 class Category
@@ -50,11 +51,8 @@ class Category
         \Magento\Catalog\Model\ResourceModel\Category $subject,
         \Magento\Catalog\Model\Category $category
     ) {
-        if ($this->request->getControllerName() == 'category') {
-            if($this->request->getCookie("quick_save", null))
-            {
-                $category->unsetData('posted_products');
-            }
+        if ($this->request->getParam(QuickSave::PARAM_IGNORE_PRODUCTS)) {
+            $category->unsetData('posted_products');
         }
 
         return [$category];
